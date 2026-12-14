@@ -40,6 +40,8 @@ Use all tools only against CTF targets, challenge data, or systems you are expli
 
 - [Sherlock](https://github.com/sherlock-project/sherlock) — username searches across public platforms.
 - [Maigret](https://github.com/soxoj/maigret) — username investigation across many websites.
+- [UserSearch](https://usersearch.com/) — web platform for username, email and phone research across public and premium data in one place.
+  Some username searches need no account; full access requires an account, and premium data is paid.
 - [Holehe](https://github.com/megadose/holehe) — checks email registration on supported services.
 - [Osintgram](https://github.com/khast3x/Osintgram) — Instagram OSINT tooling.
 
